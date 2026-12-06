@@ -1,4 +1,4 @@
-# Hospital Real Seismic Monitoring System
+# SHMDAQ
 
 Real-time acquisition of acceleration data from multiple seismic sensors using a
 National Instruments DAQ (cDAQ9185 / cDAQ9189 with NI 9230 modules). Data is
@@ -36,7 +36,7 @@ and spectral analysis (PSD / SVD).
 3. Clone the repository and switch to the deployed branch:
    ```bat
    git clone <repo-url>
-   cd Codigos_NI
+   cd SHMDAQ
    git checkout production
    ```
 4. Create the virtual environment and install the dependencies:
@@ -194,5 +194,5 @@ sine per channel and checks the PSD peaks.
 ## Authors
 
 Developed by Emilio Daroch (University of Granada, 2024–2025) for the
-**Hospital Real Seismic Monitoring System**, part of a cognitive SHM platform in
+**SHMDAQ**, part of a cognitive SHM platform in
 the BUILDCHAIN project.
